@@ -1,0 +1,10 @@
+# LangChain e LangGraph
+langchain
+langgraph
+langchain_community
+
+# Para a CLI
+typer
+
+# Para carregar variáveis de ambiente
+python-dotenv
